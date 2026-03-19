@@ -170,10 +170,10 @@ index.html
         <meta charset="UTF-8" />
         <title>ATM nearby</title>
 
-        <script src="https://cdn.jsdelivr.net/npm/ol@v10.4.0/dist/ol.js"> </script>
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol@v10.4.0/ol.css">
+        <script src="https://cdn.jsdelivr.net/npm/ol@v10.8.0/dist/ol.js"></script>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol@v10.8.0/ol.css">
         <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
-
+        
         <link rel="stylesheet" href="/static/style.css">
     </head>
 <body>
